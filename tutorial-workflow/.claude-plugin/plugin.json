@@ -1,0 +1,18 @@
+{
+  "name": "tutorial-workflow",
+  "version": "1.0.0",
+  "description": "Tutorial plugin demonstrating parallel agent orchestration workflows",
+  "author": "Claude Code Tutorial",
+  "agents": [
+    "file-scanner",
+    "web-researcher",
+    "code-analyzer"
+  ],
+  "skills": [
+    "multi-agent-scan"
+  ],
+  "permissions": {
+    "filesystem": "read-write",
+    "network": "read"
+  }
+}
